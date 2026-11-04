@@ -1,0 +1,9 @@
+{
+  "started_at": "2026-11-04T11:45:49.599543+00:00",
+  "run_id": "demo-01",
+  "mode": "真实模型 + MCP stdio",
+  "status": "completed",
+  "exit_code": 0,
+  "completed_at": "2026-11-04T11:46:52.830837+00:00",
+  "tool_calls": 7
+}

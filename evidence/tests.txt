@@ -1,0 +1,14 @@
+test_document_inventory (test_reader.ReaderTests.test_document_inventory) ... ok
+test_english_word_boundary (test_reader.ReaderTests.test_english_word_boundary) ... ok
+test_missing_keyword (test_reader.ReaderTests.test_missing_keyword) ... ok
+test_note_no_overwrite (test_reader.ReaderTests.test_note_no_overwrite) ... ok
+test_page_boundaries (test_reader.ReaderTests.test_page_boundaries) ... ok
+test_path_traversal (test_reader.ReaderTests.test_path_traversal) ... ok
+test_search_and_read_agree (test_reader.ReaderTests.test_search_and_read_agree) ... ok
+test_stdio_lifecycle_and_error_recovery (test_reader.ReaderTests.test_stdio_lifecycle_and_error_recovery) ... ok
+test_strict_arguments (test_reader.ReaderTests.test_strict_arguments) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.023s
+
+OK
