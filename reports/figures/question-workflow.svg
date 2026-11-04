@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="165" viewBox="0 0 1200 165">
+    <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10Z" fill="#4b665d"/></marker></defs>
+    <style>text{font-family:'Microsoft YaHei',sans-serif;fill:#213e34}.title{font-size:28px;font-weight:600}.sub{font-size:22px;fill:#526c61}.edge{fill:none;stroke:#4b665d;stroke-width:3;stroke-linejoin:round;marker-end:url(#arrow)}.both{marker-start:url(#arrow)}</style>
+    <rect width="100%" height="100%" fill="white"/><rect x="20" y="35" width="200" height="92" rx="9" fill="#eef4ee" stroke="#91ab9c" stroke-width="2"/>
+    <text class="title" x="120.0" y="69" text-anchor="middle">学生提问</text>
+    <text class="sub" x="120.0" y="100" text-anchor="middle">课程中的概念</text><path class="edge" d="M224 81H256"/><rect x="260" y="35" width="200" height="92" rx="9" fill="#eef4ee" stroke="#91ab9c" stroke-width="2"/>
+    <text class="title" x="360.0" y="69" text-anchor="middle">查找资料</text>
+    <text class="sub" x="360.0" y="100" text-anchor="middle">定位相关页面</text><path class="edge" d="M464 81H496"/><rect x="500" y="35" width="200" height="92" rx="9" fill="#eef4ee" stroke="#91ab9c" stroke-width="2"/>
+    <text class="title" x="600.0" y="69" text-anchor="middle">核对原文</text>
+    <text class="sub" x="600.0" y="100" text-anchor="middle">读取文字与页码</text><path class="edge" d="M704 81H736"/><rect x="740" y="35" width="200" height="92" rx="9" fill="#eef4ee" stroke="#91ab9c" stroke-width="2"/>
+    <text class="title" x="840.0" y="69" text-anchor="middle">组织回答</text>
+    <text class="sub" x="840.0" y="100" text-anchor="middle">解释概念与出题</text><path class="edge" d="M944 81H976"/><rect x="980" y="35" width="200" height="92" rx="9" fill="#f5f1e5" stroke="#91ab9c" stroke-width="2"/>
+    <text class="title" x="1080.0" y="69" text-anchor="middle">保存笔记</text>
+    <text class="sub" x="1080.0" y="100" text-anchor="middle">保留来源与要点</text></svg>
